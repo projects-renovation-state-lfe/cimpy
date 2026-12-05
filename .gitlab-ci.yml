@@ -15,7 +15,7 @@ prepare:
     GIT_SUBMODULE_STRATEGY: none
   stage: prepare
   image:
-    name: gcr.io/kaniko-project/executor:debug
+    name: ghcr.io/osscontainertools/kaniko:debug
     entrypoint: [ "" ]
   script:
     - mkdir -p /kaniko/.docker
